@@ -13,6 +13,7 @@ import AppStack from './src/routes/AppStack';
 import { StatusBar } from 'expo-status-bar';
 
 export default function App() {
+    // Loads the app fonts before rendering so every screen uses the same typography.
     const [fontsLoaded] = useFonts({
         Nunito_400Regular,
         Nunito_600SemiBold,

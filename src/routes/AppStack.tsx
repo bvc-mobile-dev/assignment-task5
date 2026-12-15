@@ -11,6 +11,7 @@ import { AuthenticationContext, AuthenticationContextObject } from '../context/A
 import { User } from '../types/User';
 
 export default function Routes() {
+    // Keeps the authenticated user available to all screens in the app.
     const [authenticatedUser, setAuthenticatedUser] = useState<User>();
 
     const authenticationContextObj: AuthenticationContextObject = {

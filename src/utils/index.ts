@@ -3,6 +3,7 @@ import jwtDecode, { JwtPayload } from 'jwt-decode';
 import { Platform } from 'react-native';
 import { LatLng } from 'react-native-maps';
 
+// Formats a byte count as a human-readable size.
 export const formatBytes = (bytes: number, decimals = 2): string => {
     if (!+bytes) return '0 Bytes';
 

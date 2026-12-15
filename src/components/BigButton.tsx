@@ -3,6 +3,7 @@ import { Feather } from '@expo/vector-icons';
 import { StyleSheet, Text } from 'react-native';
 import { RectButton } from 'react-native-gesture-handler';
 
+//pop interface to define props for big button
 interface BigButtonProps {
     label: string;
     color: string;
@@ -13,6 +14,8 @@ interface BigButtonProps {
 }
 
 export default function BigButton(props: BigButtonProps) {
+    // Renders a reusable wide action button with optional icon and custom color.
+    //feather icon
     const styles = styling(props);
     const { featherIconName, label, style, onPress } = props;
 
@@ -23,7 +26,8 @@ export default function BigButton(props: BigButtonProps) {
         </RectButton>
     );
 }
-
+// styles button dynamically based on props
+//disabled
 const styling = ({ color, disabled }: BigButtonProps) =>
     StyleSheet.create({
         button: {
