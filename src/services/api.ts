@@ -14,6 +14,7 @@ const api = axios.create({
     baseURL: 'http://0.0.0.0:3333',
 });
 
+// Sends email and password credentials to the JSON server authentication endpoint.
 export const authenticateUser = (email: string, password: string): Promise<AxiosResponse> => {
     return api.post(`/login`, { email, password });
 };

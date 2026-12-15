@@ -16,6 +16,7 @@ import { User } from '../types/User';
 import { isTokenExpired, sanitizeEmail, validateEmail } from '../utils';
 
 export default function Login({ navigation }: StackScreenProps<any>) {
+    // Collects login credentials, validates the form, restores cached login data, and authenticates the user.
     const authenticationContext = useContext(AuthenticationContext);
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');

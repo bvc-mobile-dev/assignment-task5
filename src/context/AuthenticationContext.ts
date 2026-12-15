@@ -6,4 +6,5 @@ export type AuthenticationContextObject = {
     setValue: (newValue: User | undefined) => void;
 };
 
+// Shares the current authenticated user and its updater across the navigation tree.
 export const AuthenticationContext = createContext<AuthenticationContextObject | null>(null);

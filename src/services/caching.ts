@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
+// Tries a network request first and falls back to a previously cached value on failure.
 export const getFromNetworkFirst = async <T>(key: string, request: Promise<T>): Promise<T> => {
     try {
         const response = await request;

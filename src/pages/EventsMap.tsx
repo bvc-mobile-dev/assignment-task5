@@ -11,6 +11,7 @@ import { AuthenticationContext } from '../context/AuthenticationContext';
 import mapMarkerImg from '../images/map-marker.png';
 
 export default function EventsMap(props: StackScreenProps<any>) {
+    // Displays event locations on a map and provides event and logout actions.
     const { navigation } = props;
     const authenticationContext = useContext(AuthenticationContext);
     const mapViewRef = useRef<MapView>(null);
